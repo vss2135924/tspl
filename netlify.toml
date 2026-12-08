@@ -1,0 +1,4 @@
+[build]
+  # Install dependencies if they are missing (e.g. CLI builds from a fresh checkout), then build.
+  command = "(test -x node_modules/.bin/vite || npm ci --no-audit --no-fund) && npm run build"
+  publish = "dist"
