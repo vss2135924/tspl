@@ -1,0 +1,6 @@
+{
+  "name": "TSPL — Sheet Metal Fabrication, Industrial Doors & Cleanroom Solutions",
+  "description": "Corporate website and Firebase CMS admin portal for TSPL, specializing in precision sheet metal fabrication, industrial doors, and modular cleanroom solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
